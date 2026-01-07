@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Pass</title>
+    <link rel="stylesheet" href="/CSS/common.css">
+    <link rel="stylesheet" href="/CSS/home.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="/data/img/images.png" alt="Logo" height="40">
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#" onclick="goHome()">Home</a></li>
+            <li><a href="dashboard-user.html">User</a></li>
+            <li><a href="dashboard-admin.html">Admin</a></li>
+            <li><a href="login.html" class="btn">Logout</a></li>
+        </ul>
+    </nav>
+    
+
+    <header class="hero">
+        <h1>CURFEW E-PASS MANAGEMENT SYSTEM</h1>
+    
+        <img src="/data/img/Coimbatore-to-Ooty-car.webp" 
+             alt="E-Pass Illustration" 
+             class="hero-img">
+    </header>
+    
+<script>
+    function goHome(){
+        alert("Redirecting to Home Page");
+        window.location.href = "index.html";
+    }
+    </script>
+    
+</body>
+</html>

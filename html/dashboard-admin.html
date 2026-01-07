@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/CSS/common.css">
+    <link rel="stylesheet" href="/CSS/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Admin Dashboard</div>
+        <ul class="nav-links">
+            <li><a href="dashboard-admin.html">Dashboard</a></li>
+            <li><a href="#">Requests</a></li>
+            <li><a href="login.html" class="btn">Logout</a></li>
+        </ul>
+    </nav>
+    
+
+<div class="cards">
+    <div class="card">Total Requests<br><b id="total"></b></div>
+    <div class="card">Approved<br><b id="approved"></b></div>
+    <div class="card">Pending<br><b id="pending"></b></div>
+</div>
+<tbody id="requestTable"></tbody>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Reason</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td>Ravi</td>
+        <td>Medical</td>
+        <td>Approved</td>
+    </tr>
+    <tr>
+        <td>Anu</td>
+        <td>Travel</td>
+        <td>Pending</td>
+    </tr>
+</table>
+<script src="js/dashboard.js"></script>
+<script>loadAdminDashboard();</script>
+</body>
+</html>

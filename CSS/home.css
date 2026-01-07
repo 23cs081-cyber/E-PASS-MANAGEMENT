@@ -1,0 +1,10 @@
+.hero{
+    height:90vh;
+    background:#8fbfa2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:28px;
+    text-align:center;
+}

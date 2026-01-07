@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="/CSS/common.css">
+    <link rel="stylesheet" href="/CSS/dashboard.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">User Dashboard</div>
+        <ul class="nav-links">
+            <li><a href="dashboard-user.html">Dashboard</a></li>
+            <li><a href="#">Apply Pass</a></li>
+            <li><a href="login.html" class="btn">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome">
+        <h2>👋 Welcome Back!</h2>
+        <p>Track your E-Pass requests and status in one place</p>
+        <button class="apply-btn">➕ Apply New Pass</button>
+    </section>
+
+    <!-- DASHBOARD CARDS -->
+    <div class="cards">
+        <div class="card highlight">
+            <span>📄</span>
+            My Requests
+            <b id="total"></b>
+        </div>
+
+        <div class="card success">
+            <span>✅</span>
+            Approved
+            <b id="approved"></b>
+        </div>
+
+        <div class="card warning">
+            <span>⏳</span>
+            Pending
+            <b id="pending"></b>
+        </div>
+    </div>
+    <section class="table-section">
+        <h3>📄 My Request History</h3>
+    
+        <input type="text" id="searchInput" placeholder="Search by reason..." onkeyup="searchTable()">
+    
+        <table id="requestTable">
+            <thead>
+                <tr>
+                    <th>Request ID</th>
+                    <th>Reason</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#EP101</td>
+                    <td>Medical</td>
+                    <td>02-01-2026</td>
+                    <td><span class="badge approved">Approved</span></td>
+                    <td><button class="download-btn">Download</button></td>
+                </tr>
+                <tr>
+                    <td>#EP102</td>
+                    <td>Personal</td>
+                    <td>03-01-2026</td>
+                    <td><span class="badge pending">Pending</span></td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    
+
+    <!-- STATUS PROGRESS -->
+    <section class="progress-section">
+        <h3>Approval Progress</h3>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </section>
+
+    <!-- NOTIFICATIONS & ACTIVITY -->
+    <div class="info-panels">
+        <div class="panel">
+            <h3>🔔 Notifications</h3>
+            <ul>
+                <li>Your last request is under review</li>
+                <li>Profile verified successfully</li>
+                <li>New E-Pass rules updated</li>
+            </ul>
+        </div>
+
+        <div class="panel">
+            <h3>🕒 Recent Activity</h3>
+            <ul>
+                <li>Applied for Medical Pass</li>
+                <li>Uploaded documents</li>
+                <li>Logged in today</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+    <script>
+        loadUserDashboard();
+
+        /* Sample progress logic */
+        const approved = 2;
+        const total = 5;
+        const percent = (approved / total) * 100;
+        document.getElementById("progressFill").style.width = percent + "%";
+    </script>
+
+</body>
+</html>
